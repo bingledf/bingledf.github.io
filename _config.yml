@@ -1,5 +1,5 @@
 title: bingledf
-description: A DFIR blog hosted on GitHub Pages
+description: A DFIR blog
 remote_theme: jekyll/minima
 plugins:
   - jekyll-remote-theme
