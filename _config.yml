@@ -1,5 +1,4 @@
 title: bingledf
-description: A DFIR adjacent blog
 remote_theme: jekyll/minima
 plugins:
   - jekyll-remote-theme
