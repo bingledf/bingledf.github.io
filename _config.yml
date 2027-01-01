@@ -3,9 +3,14 @@ description: A DFIR blog
 remote_theme: jekyll/minima
 plugins:
   - jekyll-remote-theme
+  - jekyll-feed
 
 minima:
   skin: auto   # follows OS/browser theme; change to "dark" to force dark mode always
   nav_links:
     - title: My gists
       url: https://gist.github.com/bingledf
+  social_links:
+    - title: GitHub Repositories
+      icon: github
+      url: https://github.com/bingledf?tab=repositories
