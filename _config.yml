@@ -6,3 +6,6 @@ plugins:
 
 minima:
   skin: auto   # follows OS/browser theme; change to "dark" to force dark mode always
+  nav_links:
+    - title: Gists
+      url: https://gist.github.com/bingledf
